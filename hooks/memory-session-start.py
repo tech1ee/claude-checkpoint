@@ -114,7 +114,7 @@ def main() -> int:
             "hookEventName": "UserPromptSubmit",
             "additionalContext": combined,
         }
-    }) + "\n")
+    }, ensure_ascii=False) + "\n")
     return 0
 
 

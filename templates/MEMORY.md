@@ -26,4 +26,4 @@ Add entries below — each links to a memory file with context about you and you
 ---
 
 _Managed by [claude-checkpoint](https://github.com/tech1ee/claude-checkpoint)_
-_Use /checkpoint to save sessions · /remember to save facts_
+_Use /checkpoint to save sessions -- /remember to save facts_
